@@ -1,0 +1,27 @@
+google_drive:
+  credentials_file: config/credentials.json
+  token_file: config/token.json
+  scopes:
+    - https://www.googleapis.com/auth/drive.readonly
+
+sharepoint:
+  client_id: YOUR_CLIENT_ID
+  tenant_id: YOUR_TENANT_ID
+  scopes:
+    - Files.Read
+
+api:
+  google_drive_base_url: https://www.googleapis.com/drive/v3
+  microsoft_graph_base_url: https://graph.microsoft.com/v1.0
+
+storage:
+  download_directory: downloads
+  extraction_directory: extracted
+
+retry:
+  max_attempts: 3
+  wait_seconds: 2
+
+logging:
+  level: INFO
+  file: connector.log

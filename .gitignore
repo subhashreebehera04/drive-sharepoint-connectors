@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+
+config/credentials.json
+config/token.json
+
+downloads/
+extracted/
+
+*.log
+.env
